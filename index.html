@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Berita Wisata Wayang Windu</title>
+
+<style>
+:root {
+    --primary: #1b4965;
+    --secondary: #62b6cb;
+    --background: #f0f8ff;
+    --white: #ffffff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: var(--primary);
+}
+
+.card {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h2 {
+    color: var(--primary);
+}
+
+.button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: var(--secondary);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: var(--primary);
+}
+
+.full-text {
+    display: none;
+    margin-top: 10px;
+    color: #333;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Berita Wisata Wayang Windu</h1>
+
+<!-- Berita 1 -->
+<div class="card">
+<img src="asset/wayang windu.jpg" alt="Wayang Windu">
+<h2>Keindahan Alam Wayang Windu Menarik Wisatawan</h2>
+<p>Wisata Wayang Windu menjadi salah satu destinasi favorit di Jawa Barat...</p>
+
+<div class="full-text">
+<p>Wayang Windu menawarkan pemandangan pegunungan yang hijau dan udara yang sangat sejuk. 
+Pengunjung dapat menikmati berbagai aktivitas seperti hiking, berfoto, hingga bersantai bersama keluarga. 
+Tempat ini juga memiliki spot sunrise yang sangat indah dan sering dikunjungi wisatawan lokal maupun luar daerah.</p>
+</div>
+
+<span class="button" onclick="toggleText(this)">Baca Selengkapnya</span>
+</div>
+
+<!-- Berita 2 -->
+<div class="card">
+<img src="asset/kebun teh6.jpg" alt="Kebun Teh">
+<h2>Perkebunan Teh Jadi Spot Favorit</h2>
+<p>Hamparan kebun teh yang luas menjadi daya tarik utama...</p>
+
+<div class="full-text">
+<p>Kebun teh Wayang Windu memiliki jalur yang bisa dilalui wisatawan untuk berjalan santai. 
+Selain itu, tempat ini sangat cocok untuk fotografi karena pemandangannya yang estetik. 
+Banyak pengunjung datang saat pagi hari untuk mendapatkan kabut tipis yang menambah keindahan suasana.</p>
+</div>
+
+<span class="button" onclick="toggleText(this)">Baca Selengkapnya</span>
+</div>
+
+<!-- Berita 3 -->
+<div class="card">
+<img src="asset/Wayang-Windu-Panenjoan-Web-5-1.jpg" alt="Camping">
+<h2>Camping Seru di Alam Terbuka</h2>
+<p>Bagi pecinta alam, tersedia area camping dengan fasilitas lengkap...</p>
+
+<div class="full-text">
+<p>Area camping di Wayang Windu sudah dilengkapi fasilitas seperti toilet, area api unggun, dan tempat parkir. 
+Pengunjung dapat menikmati malam dengan suasana tenang ditemani suara alam. 
+Kegiatan ini sangat cocok untuk refreshing dari aktivitas sehari-hari.</p>
+</div>
+
+<span class="button" onclick="toggleText(this)">Baca Selengkapnya</span>
+</div>
+
+</div>
+
+<script>
+function toggleText(button){
+    const text = button.previousElementSibling;
+    
+    if(text.style.display === "block"){
+        text.style.display = "none";
+        button.innerText = "Baca Selengkapnya";
+    } else {
+        text.style.display = "block";
+        button.innerText = "Tutup";
+    }
+}
+</script>
+
+</body>
+</html>
